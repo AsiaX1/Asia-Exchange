@@ -1,3 +1,13 @@
+> **This repository is archived.** Asia Coin (ASIA) now lives at **[github.com/Asia-Coin](https://github.com/Asia-Coin)**, which is maintained by the same owner (AsiaX1).
+>
+> - Contract source and tests: [Asia-Coin/asia-token](https://github.com/Asia-Coin/asia-token)
+> - Current whitepaper: [Asia-Coin/whitepaper](https://github.com/Asia-Coin/whitepaper)
+> - Contract: `0xf519381791c03dd7666c142d4e49fd94d3536011` (Ethereum)
+>
+> The text below is the original README from 2021–2023, kept for the record. Several plans and links in it are no longer current.
+
+---
+
 # Asia-Coin 
 OUR WHITEPAPER
 latest release - 2022/03/26
